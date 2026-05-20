@@ -41,7 +41,7 @@ export function HeroSection() {
           transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
           className="font-display mb-10 text-[10px] font-semibold uppercase tracking-[0.28em] text-white/30"
         >
-          AI Research &amp; Robotics
+          AI Research &amp; Robotic
         </motion.p>
 
         {/* Headline — Neuralink scale, tight tracking */}
