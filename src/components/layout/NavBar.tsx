@@ -178,7 +178,7 @@ export function NavBar() {
                 onClick={() => setMenuOpen(false)}
                 className="flex w-full items-center justify-center rounded-full py-4 font-sans text-[11px] font-semibold uppercase tracking-[0.18em] border border-white/30 text-white hover:bg-white hover:text-black transition-all duration-200"
               >
-                Work With U
+                Work With Us
               </Link>
             </motion.div>
           </motion.div>
